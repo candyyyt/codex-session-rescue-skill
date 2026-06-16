@@ -1,0 +1,20 @@
+# Local recovery outputs
+outputs/
+handoff*.md
+*-handoff.md
+*-clean-handoff.md
+
+# Codex private state
+.codex/
+auth.json
+sessions/
+session_index.jsonl
+archived_sessions/
+state_*.sqlite
+logs_*.sqlite
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
